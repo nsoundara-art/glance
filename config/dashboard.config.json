@@ -67,12 +67,12 @@
   },
   "cities": [
     {
-      "id": "sunnyvale",
-      "name": "Sunnyvale",
-      "region": "CA",
-      "lat": 37.3688,
-      "lon": -122.0363,
-      "timezone": "America/Los_Angeles"
+      "id": "brentwood",
+      "name": "Brentwood",
+      "region": "TN",
+      "lat": 36.0331,
+      "lon": −86.7828,
+      "timezone": "America/Chicago"
     },
     {
       "id": "los-angeles",
@@ -91,12 +91,12 @@
       "timezone": "America/New_York"
     },
     {
-      "id": "shanghai",
-      "name": "Shanghai",
-      "region": "CN",
-      "lat": 31.2304,
-      "lon": 121.4737,
-      "timezone": "Asia/Shanghai"
+      "id": "vientiane",
+      "name": "Vientiane",
+      "region": "LA",
+      "lat": 17.96667,
+      "lon": 102.6,
+      "timezone": "Asia/Indochina"
     },
     {
       "id": "tokyo",
