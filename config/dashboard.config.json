@@ -74,20 +74,13 @@
       "lon": -86.78278,
       "timezone": "America/Chicago"
     },
+    
     {
-      "id": "los-angeles",
-      "name": "Los Angeles",
-      "region": "CA",
-      "lat": 34.0522,
-      "lon": -118.2437,
-      "timezone": "America/Los_Angeles"
-    },
-    {
-      "id": "new-york",
-      "name": "New York",
-      "region": "NY",
-      "lat": 40.7128,
-      "lon": -74.006,
+      "id": "tazewell",
+      "name": "Tazewell",
+      "region": "VA",
+      "lat": 37.1236041,
+      "lon": -81.5684129,
       "timezone": "America/New_York"
     },
     {
@@ -97,38 +90,6 @@
       "lat": 17.96667,
       "lon": 102.6,
       "timezone": "Asia/Indochina"
-    },
-    {
-      "id": "tokyo",
-      "name": "Tokyo",
-      "region": "JP",
-      "lat": 35.6762,
-      "lon": 139.6503,
-      "timezone": "Asia/Tokyo"
-    },
-    {
-      "id": "london",
-      "name": "London",
-      "region": "UK",
-      "lat": 51.5072,
-      "lon": -0.1276,
-      "timezone": "Europe/London"
-    },
-    {
-      "id": "singapore",
-      "name": "Singapore",
-      "region": "SG",
-      "lat": 1.3521,
-      "lon": 103.8198,
-      "timezone": "Asia/Singapore"
-    },
-    {
-      "id": "sydney",
-      "name": "Sydney",
-      "region": "AU",
-      "lat": -33.8688,
-      "lon": 151.2093,
-      "timezone": "Australia/Sydney"
     }
   ],
   "stocks": {
